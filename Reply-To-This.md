@@ -4,13 +4,13 @@ The easiest method (unless you are subscribed to the FFmpeg mailing list and saw
 
 This file now needs to be imported into your regular mail program.
 
-## How to import an `mbox` file
+### How to import an `mbox` file
 
-### If your mail program stores mails in "maildir" format (Thunderbird, Mutt, Alpine, etc)
+#### If your mail program stores mails in "maildir" format (Thunderbird, Mutt, Alpine, etc)
 
 Simply copy the file to the `new` subfolder in your mailer's maildir folder.
 
-### If you use webmail (GMail and friends)
+#### If you use webmail (GMail and friends)
 
 You can use the command-line tool `curl` (provided that your version has IMAP support):
 
