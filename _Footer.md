@@ -1,0 +1,1 @@
+The automated GitHub integration is an adaption of [GitGitGadget](https://gitgitgadget.github.io/) and credits are due to its creators.
