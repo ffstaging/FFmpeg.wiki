@@ -43,9 +43,23 @@ Here's an overview about how it's working:
   do it in a nice way without repeating all those quoted lines 
   each time
 
+- The PR message is sent as the cover-letter text [Patch 0/n]
+  Markdown is converted to ASCII
+
+- Commit messages are checked for compliance
+
+- CI builds are run on the last commit (yet you can submit 
+  without waiting)
+
+- Cover-letters sent to the ML include a range-diff, showing
+  the changes from the previous version
+  They also include Git links to directly check out the patchset
+
 What's convenient is the way how you submit new versions of a patchset:
 
 - After having applied the changes locally, you just (force-) push
   the branch again, and post another comment with "/submit"
   Everything is done automatically then: the patchset version 
   number is increased, new patches are generated and sent to the ML
+
+
